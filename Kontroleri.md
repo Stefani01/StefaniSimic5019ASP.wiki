@@ -10,7 +10,7 @@ Omogućava korisnicima da dobiju token / da se uloguju
 
 ***
 
-### AlbumController
+## AlbumController
 
 Korisnici mogu da vrse sve crud operacije u zavisnosti od dodeljenih privilegija.
 
