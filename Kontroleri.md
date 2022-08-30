@@ -5,7 +5,7 @@ Popunjavanje baze inicijalnim podacima.
 Registracija anonimnih korisnika
 
 ## TokenController
-Omogućava korisnicima da dobiju token / da se uloguju
+Omogućava korisnicima da se uloguju (dobijanjem tokena)
 
 
 ***
@@ -40,4 +40,4 @@ Korisnici mogu da dodaju i brisu lajkove dodeljene albumima ukoliko su mu dodelj
 
 ## UserController
 
-Korisnik sa ID: 1 moze da vrsi pretragu registrovanih korisnika, pregled korisnika, brisanje korisnika, dodavanje privilegija i izmenu dodeljenih privilegija.
+Korisnik adminuser moze da vrsi pretragu registrovanih korisnika, pregled korisnika, brisanje korisnika, dodavanje privilegija i izmenu dodeljenih privilegija.
