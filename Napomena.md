@@ -1,3 +1,5 @@
+Korisnici se loguju preko username i password. Lozinka za svakog korisnika je lozinka123*
+
 Podeševanje baze podataka
 1. Način - Migracije i Seeder
 2. Način - Skripta
